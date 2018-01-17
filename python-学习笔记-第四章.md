@@ -15,12 +15,18 @@ if函数格式
 
 
 •
-if函数运算符
+if函数逻辑运算符
 
     if xxx != xxx:
-       print("true")
+        print("true")
+    
+    if xxx and xxx:
+        print("true")
 
-!=不等于逻辑符
+    if xxx or xxx:
+        print("true")
+
+!=不等于，and=必须所有条件全部达成返回值true，or只要有一个条件达成返回值true。
 
 
 •
@@ -31,6 +37,8 @@ if比较数字
     if xx <= xx 小于等于
     if xx > xx 大于
     if xx >= xx 大于等于
+
+
 •
 •
 •
