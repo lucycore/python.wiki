@@ -20,12 +20,6 @@ if函数逻辑运算符
     if xxx != xxx:
         print("true")
     
-    if xxx and xxx:
-        print("true")
-
-    if xxx or xxx:
-        print("true")
-
 !=不等于
 
 
