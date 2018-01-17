@@ -26,7 +26,7 @@ if函数逻辑运算符
     if xxx or xxx:
         print("true")
 
-!=不等于，and=必须所有条件全部达成返回值true，or只要有一个条件达成返回值true。
+!=不等于
 
 
 •
@@ -40,6 +40,15 @@ if比较数字
 
 
 •
+if函数检查多个条件
+
+    if xxx and xxx:
+        print("true")
+
+    if xxx or xxx:
+        print("true")
+
+and=必须所有条件全部达成返回值true，or只要有一个条件达成返回值true。
 •
 •
 •
