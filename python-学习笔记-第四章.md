@@ -36,13 +36,14 @@ if比较数字
 •
 if函数检查多个条件
 
-    if xxx and xxx:
+    if xxx == yyy and aaa == bbb:
         print("true")
 
-    if xxx or xxx:
+    if (xxx == yyy) or (aaa == bbb):
         print("true")
 
-and=必须所有条件全部达成返回值true，or只要有一个条件达成返回值true。
+and=必须所有条件全部达成返回值true，or只要有一个条件达成返回值true,括号仅仅是为了可读性。
+
 •
 •
 •
