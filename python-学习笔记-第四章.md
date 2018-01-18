@@ -92,7 +92,7 @@ age为年龄，elif可添加很多个判定条件。更多情况可省略else。
     hi = ["gyj","zz"]
 
     if "gyj" in hi:
-    	    print("\n列表名单内有宫逸君")
+        print("\n列表名单内有宫逸君")
 
     if "wwb" in hi:
 	    print("\n列表名单内有汪文博")
