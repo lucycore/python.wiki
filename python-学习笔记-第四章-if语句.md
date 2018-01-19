@@ -139,4 +139,3 @@ if语句处理列表演示举例：
 	    else:
 		    print(str(z_1) + "nd")
 注意添加str函数
-~
