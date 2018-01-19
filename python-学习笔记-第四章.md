@@ -106,6 +106,7 @@ age为年龄，elif可添加很多个判定条件。更多情况可省略else。
 if语句处理列表演示举例：
 
 判断列表中的特殊值
+
     names = []
     if names:
         for name in names:
@@ -115,13 +116,17 @@ if语句处理列表演示举例：
 		        print("您好，欢迎登陆！")
     else:
 	    print("请输入用户名")
+
 使用多个列表检查特殊值
+
     for u_1 in users: //users是已储存的名字列表
 	    if u_1 in users_2: //users_2用户输入的名字列表
 		    print("抱歉，" + u_1 + "这个用户名已被注册！")
 	    else:
 		    print(u_1 + "这个用户名可以使用！")
+
 列表if连续判断
+
     z = list(range(1,11))
 
     for z_1 in z:
