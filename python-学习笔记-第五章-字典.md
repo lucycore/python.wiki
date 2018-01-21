@@ -28,4 +28,11 @@ python 学习笔记 第五章
 
     del friend["hi"]
 
-•由类似对象组成的字典（未完成！）
+•由类似对象组成的字典
+
+    my_games = {
+	    "pc":"GTA5",
+	    "mac_os":"final_cut_pro",
+	    "ipad":"皇室战争",
+	    "iphone":"皇权",
+    }
