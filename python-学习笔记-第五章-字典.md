@@ -36,3 +36,37 @@ python 学习笔记 第五章
 	    "ipad":"皇室战争",
 	    "iphone":"皇权",
     }
+
+
+•遍历列表中的一对值
+
+    for key, value in my_games.items():      //声明两个变量key和value，使用items()函数将键和值存入变量之中。
+        print(key)                           //打印key变量
+        print(value)                         //打印value变量
+
+注意！！！items()是一个函数，不要忘记填写
+注意！！！！！pthon打印列表的方式并不是按照顺序打印的！！！
+
+
+•遍历字典中的键和值，键，值函数
+
+    for key, value in my_games.items():         //items() 选定键和值
+        print(key)                           
+        print(value)                         
+
+    for game_platform in my_games.keys():       //keys() 选定键
+        print(game_platform)
+    
+    for game_name in my_games.values():         //values() 选定值
+        print(game_name)
+    
+
+•keys()函数也可以使用来检查字典
+
+    if "X-box" in my_games.keys():              //直接调用键
+
+
+•
+•
+•
+•
