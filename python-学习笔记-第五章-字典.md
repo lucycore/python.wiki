@@ -66,7 +66,14 @@ python 学习笔记 第五章
     if "X-box" in my_games.keys():              //直接调用键
 
 
-•
-•
+•按照顺序遍历字典中的键/值
+
+    for game in sorted(my_games.keys())         //sorted()函数按照顺序打印键
+
+
+•排除字典中的重复的值
+
+    for game in set(my_games.values())          //set()函数过滤掉重复的值
+
 •
 •
