@@ -29,3 +29,6 @@ python2.7 和 python3 中的input函数不一样！
 在python2.7中 若要使用以上input函数内容
 
 使用 "raw_input" 函数。
+
+
+lucycore
