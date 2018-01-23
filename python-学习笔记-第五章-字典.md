@@ -76,7 +76,14 @@ python 学习笔记 第五章
 
     for game in set(my_games.values())          //set()函数过滤掉重复的值
 
-•
+•列表中嵌套字典
+
+    hi_0 = {"1":"bale"}
+    hi_1 = {"w":"hala"}
+
+    hi = [hi_0,hi_1]
+
+
 •
 •
 •
