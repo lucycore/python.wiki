@@ -30,5 +30,34 @@ python2.7 和 python3 中的input函数不一样！
 
 使用 "raw_input" 函数。
 
+•while循环
 
-lucycore
+    z = 0                       //while函数基本用法
+    while z < 5 :
+        z = z + 1
+
+    z = ""                      //while函数，让用户选择退出循环
+    while z != "q!":
+    z = raw_input("请问您需要些什么？:")
+
+•while循环，使用标志来退出循环
+
+    active = true               //创建一个标志
+    while active != false       //使用很多条件来改变标志
+
+•使用break来退出循环
+
+    break                       //直接插入到while循环中的缩进部分
+
+•使用continue来返回到循环的开始
+
+    continue                    //直接插入到while循环中，神奇的函数
+
+
+
+
+
+
+
+
+
