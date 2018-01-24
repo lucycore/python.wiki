@@ -53,7 +53,7 @@ python2.7 和 python3 中的input函数不一样！
 
     continue                    //直接插入到while循环中，神奇的函数
 
-
+••••••••••••••
 
 
 
