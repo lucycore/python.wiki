@@ -53,7 +53,27 @@ python2.7 和 python3 中的input函数不一样！
 
     continue                    //直接插入到while循环中，神奇的函数
 
-••••••••••••••
+•使用while函数进行列表的移动
+
+    sandwich = ["金枪鱼三明治","蛋黄酱三明治","大虾三明治"]  //创建一个列表
+    my_sandwich = []                                    //创建一个空白的列表
+    while sandwich :                                    //while循环 sandwich列表
+        ls = sandwich.pop()                             //使用pop()函数弹出删除列表
+        my_sandwich.append(ls)                          //将pop()弹出的内容添加入另一个列表
+
+•while函数删除列表中的指定元素
+
+    while "cat" in animals:                             //使用while函数检查列表
+        animals.remove("cat")                           //指定列表删除指定内容
+
+•使用用户输入填充字典（实际实例请见input8.py）
+
+    hi = input()                 //用户输入第一个值
+    hi_2 = input()               //用户输入第二个值
+    zd[hi] = hi_2                //指出字典，将第一个值设为键，第二个值设为值
+
+
+
 
 
 
