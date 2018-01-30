@@ -32,5 +32,14 @@ python 学习笔记 第七章
         print("你好！你的名字叫做：" + name)    
         print("你今年" + age + "岁了")
 
-••••••••
+•返回值return
+
+    def hi(name):                       //创建一个函数和形参
+        name_1 = name.title()           //将实参修改并存入另一个变量之中
+        return full_name.title()        //使用return将值返回到hi函数
+
+•将实参变得可选
+
+
+••••••
 
