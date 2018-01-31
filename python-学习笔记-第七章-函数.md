@@ -36,10 +36,50 @@ python 学习笔记 第七章
 
     def hi(name):                       //创建一个函数和形参
         name_1 = name.title()           //将实参修改并存入另一个变量之中
-        return full_name.title()        //使用return将值返回到hi函数
+        return name_1                   //使用return将值返回到hi函数
 
 •将实参变得可选
 
+    def hi(name,age):                   //创建一个函数hi，两个变量name和age
+        if age:                         //重点！！！python中将非空字符串解读为true
+            print(name + age)           //if age意思是判断age是否有字符串内容
+        else:
+            print(name)
 
-••••••
+•返回列表
+
+    def hi(name,age):            
+        user = {'namex':name, 'agex':age} //创建一个字典
+        return user         //将字典返回到hi函数
+    hix = hi('dzj','16')    //重点！！！将返回的hi函数的值存入hix变量
+    print(hix)
+
+•结合使用while和函数
+ 
+    while True：          //进入while无限循环，没有设置推出条件
+       name = raw_input('name')   //用户输入name存入name中
+       age = raw_inout('age')     //用户输入age存入age中
+       hi(name,age)      //调用上面的函数hi(),将两个变量输入
+
+•传递列表
+
+    names = ['dzj','wwb','zz']     //创建一个列表
+    def hi(name):                  //创建一个函数和一个形参
+        for namex in name:         //将name列表中的值迭代到namex中
+            print('hello! ' + namex)
+    hi(names)      //调用hi()函数，实参为names列表
+
+•修改列表
+
+    def hi(name):       //创建函数hi()
+        while name:     //重点！！！whlie正在判断name列表中是否还有值，如果有则True 没有相反
+            new_name = name.pop()   //重点！！！pop()函数正在删除列表中的值
+                                    //所以此while循环并非无限循环
+
+•禁止修改列表
+
+    ls_name = names[:]     //将列表备份
+    hi(ls_name)            //传入函数列表的副本
+
+•••••••••
 
