@@ -10,4 +10,4 @@ Python在Mac os环境下没有权限运行解决方案
 #!/usr/bin/env python
 
 生成pyc代码
-# python -m py_compile /Users/lucy/Desktop/lucycore.py
+# python -m py_compile 文件目录
