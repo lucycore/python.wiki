@@ -105,5 +105,23 @@ python 学习笔记 第七章
 
 重点！！！记得返回值和存入变量！！！！
 
-••••••
+•模块 导入整个模块
+
+    import xxx  //使用import函数导入xxx.py的所有函数
+    xxx.hi()    //使用点记法调用xxx中的hi函数
+
+•导入特定模块
+
+    from xxx import hi    //使用from import 来导入一个函数
+    hi()                  //直接调用
+
+•使用as建立别名
+
+    import xxx as x       //在函数后面添加as 将xxx重命名为x
+    from xxx import hi as h    //在函数后面添加as 将函数hi重命名为h
+
+•导入模块中所有函数
+
+    from xxx import *     //从xxx.py导入所有函数
+    hi()                  //导入的函数可以直接调用
 
