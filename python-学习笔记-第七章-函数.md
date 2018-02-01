@@ -81,5 +81,29 @@ python 学习笔记 第七章
     ls_name = names[:]     //将列表备份
     hi(ls_name)            //传入函数列表的副本
 
-•••••••••
+•传递任意数量的实参
+
+    def eat(*food):        //重点！创建一个函数，使用*号把传入函数的值存入food元组
+        print(food)        //打印food元组
+
+•结合位置实参和任意数量实参
+
+重点！！！任意数量实参必须在位置实参后面！
+
+    def eat(sandwich,*qt):   //创建一个函数，位置形参在前，存为元组
+        print(sandwich)      //打印
+        print(qt)
+
+•使用任意数量的关键字实参
+
+    def user(name,age,**qt):       //重点！创建函数user，使用**qt来将输入值存入名为qt的字典
+        users = {}                 //创建一个空的字典
+        users['name'] = name       //给字典赋值
+        users['age'] = age         //给字典赋值
+        for k, y in qt.items():    //重点！！！使用forin循环将qt字典拆分，记得加入items()函数
+            users[k] = y           //给字典赋值
+
+重点！！！记得返回值和存入变量！！！！
+
+••••••
 

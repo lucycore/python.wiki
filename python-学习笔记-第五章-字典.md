@@ -44,21 +44,21 @@ python 学习笔记 第五章
         print(key)                           //打印key变量
         print(value)                         //打印value变量
 
-注意！！！items()是一个函数，不要忘记填写
+重点！！！items()是一个函数，不要忘记填写
 
-注意！！！！！pthon打印列表的方式并不是按照顺序打印的！！！
+重点！！！pthon打印列表的方式并不是按照顺序打印的！！！
 
 
 •遍历字典中的键和值，键，值函数
 
-    for key, value in my_games.items():         //items() 选定键和值
+    for key, value in my_games.items():         //items() 重点！！！选定键和值
         print(key)                           
         print(value)                         
 
-    for game_platform in my_games.keys():       //keys() 选定键
+    for game_platform in my_games.keys():       //keys() 重点！选定键
         print(game_platform)
     
-    for game_name in my_games.values():         //values() 选定值
+    for game_name in my_games.values():         //values() 重点！选定值
         print(game_name)
     
 
