@@ -46,5 +46,11 @@ python 学习笔记 第八章
        def jiajia(self,g):   //声明函数jiajia，创建变量g提供用户输入
            self.age += g     //使用+=符在self.age的原有值上添加用户输入值
 
-••••••••••
+•继承
+
+    class Hi(HL):            //生成一个类，括号中需要包涵要继承的类的名称
+        def __init__(self,name):   //创建
+            super(Hi,self).__init__(name)
+
+•••••••••
 
