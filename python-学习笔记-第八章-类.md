@@ -49,8 +49,44 @@ python 学习笔记 第八章
 •继承
 
     class Hi(HL):            //生成一个类，括号中需要包涵要继承的类的名称
-        def __init__(self,name):   //创建
-            super(Hi,self).__init__(name)
+        def __init__(self,name):   //创建变量名name，class的形参
+            super(Hi,self).__init__(name)    //使用super()函数来将继承关联
+            //python2.7版本中，super()函数括号中需要加入子类名和self，python3则不用
 
-•••••••••
+•给子类定义属性和函数
+
+    class Hi(HL):            //生成一个类，括号中需要包涵要继承的类的名称
+        def __init__(self,name):   //创建变量名name，class的形参
+            super(Hi,self).__init__(name)    //使用super()函数来将继承关联
+            self.age = 0    //定义age属性为0
+        def ha(self):       //创建函数步骤相同
+            print(str(self.age))
+
+•重写父类
+
+    class Hi(HL):            //生成一个类，括号中需要包涵要继承的类的名称
+        def __init__(self,name):   //创建变量名name，class的形参
+            super(Hi,self).__init__(name)    //使用super()函数来将继承关联
+        def hi(self):                   //创建一个与父类中名称相同的类
+            print('hi' + self.name)     //python会直接覆盖继承的父类
+
+•将实例用作属性
+ 
+    class Hi(object):             //创建类Hi
+        def __init__(self,age):   
+            self.age = age
+        def ag(self):
+            print(str(age))
+
+    class Hii(object):      //创建类Hii 无需继承
+        def __init__(self,name,sex):
+            self.name = name
+            self.sex = sex
+            self.age = Hi()   //创建变量self.age 直接赋值类Hi
+
+    y = Hii('dzj','man')    //创建一个变量y来存储类
+    y.age.ag()      //调用是使用点记法，指定变量，然后指定赋值变量，指定变量中的函数名称
+
+•
+•••••
 
