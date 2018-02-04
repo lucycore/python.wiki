@@ -23,3 +23,28 @@ python 学习笔记 第八章
                self形参必须排在第一位，python会自动运行
                所有其他实参全部存入self，调用时都以self.开头。
     重点！！！python2.7版本需要在User()的括号中填写object，python3不需要
+
+•给属性指定默认值
+
+    class HL(object):       //创建一个类 python2.7版本
+        def __init__(self,name):     //创建函数init，并声明两个变量self和name
+            self.name = name         //将self.name与name变量建立关联
+            self.age = 0             //创建一个变量self.age并赋值0（默认值）
+            //有默认值的函数，就不需要在init中添加形参了
+
+•修改属性值的三种方法
+
+    1，直接修改属性的值
+       hi = HL(dzj)   //使用变量存储类
+       hi.age = 16    //直接使用点记法，修改属性age，无需添加self和函数名
+    2，使用函数修改属性的值
+       '''以上类部分省略'''
+       def jia(self,g):    //声明函数jia，创建变量g提供用户输入
+           self.age = g    //使用点记法给age赋值（class内需要添加self）
+    3，使用函数让值递增
+       '''以上类部分省略'''
+       def jiajia(self,g):   //声明函数jiajia，创建变量g提供用户输入
+           self.age += g     //使用+=符在self.age的原有值上添加用户输入值
+
+••••••••••
+
