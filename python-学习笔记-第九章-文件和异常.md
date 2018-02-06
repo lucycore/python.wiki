@@ -50,7 +50,11 @@ Python 学习笔记 第九章
     else:
         print('no!')    //假的打印no
 
-•
+•替换文本内容
+
+    hi = 'hawe'      //创建一个字符串
+    hii = hi.replace('ha','bela')  //replace()函数来将 ha 替换为 bela 记得加引号和逗号
+    print(hii）
 
 •
 
