@@ -56,6 +56,27 @@ Python 学习笔记 第九章
     hii = hi.replace('ha','bela')  //replace()函数来将 ha 替换为 bela 记得加引号和逗号
     print(hii）
 
-•
+•写入文件
 
-•
+    hi = 'time.txt'      //将路径存入变量hi中
+    with open(hi,'w') as hii:       //使用with函数自动关闭文件，使用open打开变量hi中的路径*2*
+        hii.write('I love python')  //使用write()函数将文本写入txt文件
+    //*2* open括号中，路径hi后面被逗号隔开的字符串w代表写入模式
+    //相同原理的模式还有 'r'阅读模式 'w'写入模式 'a'添加模式
+    //注意！'w'模式十分危险，要谨慎使用！！！
+    //如果没有文件，python会自动创建，如果文件内有内容，python会自动清空其中内容
+    //提醒：写入数字时，记得使用函数转换
+
+•写入多行时
+
+    '''with部分省略'''         
+    hii.write('helli!\n')   //write函数写入文本时换行需要添加换行符！
+    hii.write('my name is duanzijie\n')
+
+•附加到文件
+
+    hi = 'time.txt'      //将路径存入变量hi中
+    with open(hi,'a') as hii:       //使用with函数自动关闭文件，使用open打开变量hi中的路径,进入添加模式
+        hii.write('I love python')  //使用write()函数将文本添加入txt文件
+
+••••••••••
