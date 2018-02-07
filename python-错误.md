@@ -15,3 +15,11 @@ Python在Mac os环境下没有权限运行解决方案
 在创建类时python2.7版本需要在User()的括号中填写
 # object
 python3不需要
+
+
+在 Windows 设置环境变量
+在环境变量中添加Python目录：
+在命令提示框中(cmd) : 输入 
+# path=%path%;C:\Python 
+按下"Enter"。
+注意: C:\Python 是Python的安装目录。
