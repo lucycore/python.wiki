@@ -25,6 +25,6 @@ python3不需要
 注意: C:\Python 是Python的安装目录。
 
 windows终端无法显示中文，显示乱码。在print字串符后面添加
-#.decode("utf-8").encode("gb2312")
+# .decode("utf-8").encode("gb2312")
 # print '下载完成'.decode("utf-8").encode("gb2312")
 
