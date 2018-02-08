@@ -79,4 +79,19 @@ Python 学习笔记 第九章
     with open(hi,'a') as hii:       //使用with函数自动关闭文件，使用open打开变量hi中的路径,进入添加模式
         hii.write('I love python')  //使用write()函数将文本添加入txt文件
 
-••••••••••
+•异常 处理异常
+
+    try:             //函数try用于尝试代码，如代码无法运行跳转到except模块
+        hi = 5/0     //尝试代码将5除0存入变量hi中
+    except:          //如果错误运行的模块
+        print('no!') //出现错误，打印‘no‘
+    else:            //如果没有出现错误则运行的模块
+        print(hi)    //打印hi
+
+•出现异常时禁止报错
+
+    '''try结构省略'''
+    except:          //出现错误则执行的模块
+        pass         //使用pass函数，使python不会返回任何报告
+
+••••••••

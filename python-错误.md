@@ -23,3 +23,5 @@ python3不需要
 # path=%path%;C:\Python 
 按下"Enter"。
 注意: C:\Python 是Python的安装目录。
+
+
