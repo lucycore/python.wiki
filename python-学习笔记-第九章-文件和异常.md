@@ -94,4 +94,13 @@ Python 学习笔记 第九章
     except:          //出现错误则执行的模块
         pass         //使用pass函数，使python不会返回任何报告
 
-••••••••
+•存储数据json.dump()和json.load()
+
+    import json      //导入模块json
+    numbers = [1,2,3,4,5,6,7,8,9]          //生成一个含有数字1到9的列表
+    filename = 'numbers.json'              //将路径存入变量中
+    with open(filename,'w') as ojbk:       //打开文件，存入ojbk中
+        json.dump(numbers,ojbk)            //使用函数json.dump 让变量numbers存入ojbk
+
+    with open(filename) as zx:        //打开文件，存入变量zx中
+        number = json.load(zx)        //使用函数json.load 读取变量zx 存入number中
