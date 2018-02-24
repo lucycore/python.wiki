@@ -36,3 +36,7 @@ django如遇到迁移模型外键错误
 django遇到迁移失败未迁移可以尝试输入
 
 # python manage.py migrate 用于重构数据库结构
+
+django运行时发生URL指定名称错误，在列表urlpatterns前加入（app的urls）
+
+# app_name='应用名称' 
