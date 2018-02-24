@@ -28,3 +28,8 @@ windows终端无法显示中文，显示乱码。在print字串符后面添加
 # .decode("utf-8").encode("gb2312")
 # print '下载完成'.decode("utf-8").encode("gb2312")
 
+如遇到迁移模型外键错误
+
+尝试在外键值后面添加
+
+#  ,on_delete=models.CASCADE
