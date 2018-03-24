@@ -40,3 +40,12 @@ django遇到迁移失败未迁移可以尝试输入
 django运行时发生URL指定名称错误，在列表urlpatterns前加入（app的urls）
 
 # app_name='应用名称' 
+
+<br>
+<br>
+<br>
+<br>
+
+<p>Linux centos7 开启端口指令：</p>
+<h1>firewall-cmd --permanent --add-port=80/tcp</h1>
+<p>"--add" 可以替换为 "--remove" 用于删除端口
