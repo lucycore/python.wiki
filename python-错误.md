@@ -24,6 +24,16 @@ python3不需要
 按下"Enter"。
 注意: C:\Python 是Python的安装目录。
 
+你的设置没有问题。
+<br>
+请查看一下PATHEXT这个环境变量，这个变量告知系统用户没有输入扩展名时所需要尝试的扩展名。
+<br>
+比如PATHEXT=.exe;.py，你输入python后，系统会根据环境变量path里的路径查找python.exe、python.py。
+<br>
+exe是windows的可靠扩展名，在命令提示符中默认会搜索（我的猜测）。
+<br>
+如果PATHEXT中没有.exe（有“.”，记得加分号），就加上试试；如果没有PATHEXT，就新建一个。
+
 windows终端无法显示中文，显示乱码。在print字串符后面添加
 # .decode("utf-8").encode("gb2312")
 
