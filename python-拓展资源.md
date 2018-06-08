@@ -14,7 +14,7 @@ request.urlretrieve(url, r"C:\Users\l\Desktop\install.exe")
 
 <br>
 
-python 创建路径函数
+python 创建路径函数<br>
 import os<br>
 mblj = r'C:\python\sun36x64'<br>
 os.makedirs(mblj)<br>
