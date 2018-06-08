@@ -32,6 +32,35 @@ os.path.exists("test_file.txt")<br>
 
 <br>
 
+<br>
+
+python删除文件函数<br>
+import os<br>
+os.remove("my_file.exe")<br>
+
+<br>
+
+<br>
+
+python别人写的递归删除文件函数<br>
+def remove_dir(dir):<br>
+	#用于删除路径的函数<br>
+	dir = dir.replace('\\', '/')<br>
+	if(os.path.isdir(dir)):<br>
+		for p in os.listdir(dir):<br>
+			remove_dir(os.path.join(dir,p))<br>
+		if(os.path.exists(dir)):<br>
+			os.rmdir(dir)<br>
+	else:<br>
+		if(os.path.exists(dir)):<br>
+			os.remove(dir)<br>
+
+remove_dir(r'C:\python')<br>
+
+<br>
+
+<br>
+
 python判断文件夹是否存在<br>
 import os<br>
 os.path.exists(test_dir)<br>
