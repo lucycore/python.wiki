@@ -4,7 +4,9 @@ python ssh服务器模版：paramiko
 代码：pip install paramiko
 
 <br>
+
 <br>
+
 python3 实现简单的下载<br>
 from urllib import request<br>
 url = "http://lucyx.cn/xz/install.exe"<br>
@@ -22,6 +24,7 @@ os.makedirs(mblj)<br>
 <br>
 
 <br>
+
 python实现解压压缩包<br>
 import zipfile<br>
 azip = zipfile.ZipFile('bb.zip')<br>
