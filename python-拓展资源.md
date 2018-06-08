@@ -18,3 +18,11 @@ python 创建路径函数<br>
 import os<br>
 mblj = r'C:\python\sun36x64'<br>
 os.makedirs(mblj)<br>
+
+<br>
+
+<br>
+python实现解压压缩包<br>
+import zipfile<br>
+azip = zipfile.ZipFile('bb.zip')<br>
+azip.extractall()<br>
