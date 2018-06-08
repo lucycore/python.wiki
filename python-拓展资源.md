@@ -25,6 +25,22 @@ os.makedirs(mblj)<br>
 
 <br>
 
+python判断文件是否存在<br>
+import os<br>
+os.path.exists("test_file.txt")<br>
+返回True/False<br>
+
+<br>
+
+python判断文件夹是否存在<br>
+import os<br>
+os.path.exists(test_dir)<br>
+返回True/False<br>
+
+<br>
+
+<br>
+
 python实现解压压缩包<br>
 import zipfile<br>
 azip = zipfile.ZipFile('bb.zip')<br>
