@@ -74,3 +74,20 @@ python实现解压压缩包<br>
 import zipfile<br>
 azip = zipfile.ZipFile('bb.zip')<br>
 azip.extractall()<br>
+
+<br>
+
+<br>
+
+python多进程循环错误<br>
+在程序入口if语句中加入以下函数<br>
+if __name__ == "__main__":<br>
+multiprocessing.freeze_support()<br>
+
+<br>
+
+<br>
+
+python 套接字发送接收编码问题<br>
+读取函数后加.decode()<br>
+发送函数后加.encode()<br>
