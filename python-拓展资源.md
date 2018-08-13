@@ -91,3 +91,15 @@ multiprocessing.freeze_support()<br>
 python 套接字发送接收编码问题<br>
 读取函数后加.decode()<br>
 发送函数后加.encode()<br>
+
+<br>
+
+<br>
+
+python 动态动态变量生成<br>
+locals() 函数
+
+<br>
+
+<br>
+
